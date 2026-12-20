@@ -1,26 +1,26 @@
 {
- "version": "0.68.2",
- "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/juego/0.68.2/index.html",
- "sha256": "04e1e9cdf2545553d05563df7cdb2b60756918f4c2f050391911d1f4b3e75be2",
- "bytes": 25162218,
- "notas": "Red más estable: la partida va por la base del juego y si se corta internet se vuelve a conectar sola, con aviso. Volver a la sala funciona aunque se caiga todo.",
- "urlLiviano": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/juego/0.68.2/liviano.html",
- "sha256Liviano": "d0b5035660de42c075df7478a20b077723855db74d580817273eb9e4b3452c48",
- "bytesLiviano": 9128986,
+ "version": "0.69.0",
+ "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/juego/0.69.0/index.html",
+ "sha256": "d53793675163b5dd9db0abcba88b3d2f551b61ada089e5b021b3232647b26f1d",
+ "bytes": 26277383,
+ "notas": "Cada pueblo con su propio ejército, canoas de guerra, ropa y herramientas que cambian con cada mejora, menos edificios, depósitos que guardan, se abandonan y se saquean, antorchas, fuego de señal y arreo de hacienda. La computadora usa todo lo nuevo.",
+ "urlLiviano": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/juego/0.69.0/liviano.html",
+ "sha256Liviano": "c9a4f49fbbb4a72225faf4e7f326abff5c5023b609cdfb5ce3aefef1bb7101ba",
+ "bytesLiviano": 9281356,
  "paquetes": [
   {
    "nombre": "edificios",
-   "archivo": "edificios-d409d1b7ef9f.pak",
-   "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/arte/edificios-d409d1b7ef9f.pak",
-   "sha256": "d409d1b7ef9f7cb4c76fd6c364960cd513b13e12f8dc505cea1f63375db59766",
+   "archivo": "edificios-fb6aa2377b85.pak",
+   "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/arte/edificios-fb6aa2377b85.pak",
+   "sha256": "fb6aa2377b8511deb5dcd0c380371496160558080689518dfb98b6fb4f727076",
    "bytes": 3828425
   },
   {
    "nombre": "gente",
-   "archivo": "gente-d07c738a934d.pak",
-   "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/arte/gente-d07c738a934d.pak",
-   "sha256": "d07c738a934d7ad1164d8b39761be1479ce1f739156ef9c1f89ad19fbef022d1",
-   "bytes": 10784262
+   "archivo": "gente-c7d9803f144e.pak",
+   "url": "https://raw.githubusercontent.com/facundoavila306-spec/trawun-mapu/main/arte/gente-c7d9803f144e.pak",
+   "sha256": "c7d9803f144ea7261cf5167ad54807de291d012a6390d809e5c7a7bf1cf632fb",
+   "bytes": 11684565
   }
  ]
 }
